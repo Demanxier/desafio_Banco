@@ -1,0 +1,15 @@
+target/
+build/
+out/
+.gradle/
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.metadata/
+*.class
+.env
+*.log
+.DS_Store
